@@ -1,3 +1,5 @@
+## The more details can be refer to [9417-group Q7 report.pdf](https://github.com/user-attachments/files/23493498/9417-group.Q7.report.pdf)
+
 # Customer Feedback Classification Project Group Q7
 
 This project uses the ​**DANN model from SETI_EfficientUnet + DANN + Classifier** ([available on Kaggle](https://www.kaggle.com/code/woosungyoon/seti-efficientunet-dann-classifier))
